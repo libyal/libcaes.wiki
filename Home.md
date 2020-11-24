@@ -2,7 +2,6 @@ libcaes is a library to support cross-platform AES encryption.
 
 Project information:
 
-
 * Status: alpha
 * Licence: LGPLv3+
 
